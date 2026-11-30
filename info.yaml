@@ -2,7 +2,7 @@
 project:
   title:        "8 bit Adder"      # Project title
   author:       "Sai Suhanth"      # Your name
-  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  discord:      "NA"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "Adds two 8-bit inputs and outputs the 8-bit sum"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
